@@ -21,7 +21,9 @@ THE OBJECTIVE OF THIS LAB ASSIGNMENT IS TO PRACTICE TUPLES,LISTS, STRINGS, CLASS
 Following are the problems given in lab assignment, screenshots of code and output are shown below 
 
 **1) Write a program that computes the net amount of a bank account based a transaction log from console input.** 
+
 **Work-Flow:** 
+
       In this we need to input the console with the required type of transaction and the amount and the program needs to output the balance after the transaction. In this program the user can input W for withdrawal and D for deposit and then the amount. In this we used the split operator to split the input into type of transaction and then the amount. The amount is then converted into int type and then the transaction is processed based on the type of transaction inputted.
 
 **Code:**
