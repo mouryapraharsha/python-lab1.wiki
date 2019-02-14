@@ -26,9 +26,14 @@ Following are the problems given in lab assignment, screenshots of code and outp
 
 **Code:**
 
+![](https://github.com/dsantosh1111/python/blob/master/lab1/1.png)
+
+
 
 
 **Output:**
+
+![](https://github.com/dsantosh1111/python/blob/master/lab1/2.png)
 
 
 
@@ -39,10 +44,12 @@ In this we have tuples with students names and their marks in each subject. We n
 
 **Code:**
 
+![](https://github.com/dsantosh1111/python/blob/master/lab1/3.png)
 
 
 **Output:**
 
+![](https://github.com/dsantosh1111/python/blob/master/lab1/4.png)
 
 
 **3) Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending both the classes.Also find the list of students who are not common in both the classes. Print the both lists. Consider accepting the input from the console for list of students that belong to class “Python” and class “Web Application”.**
@@ -51,11 +58,12 @@ In this we have tuples with students names and their marks in each subject. We n
 
 **Code:**
 
+![](https://github.com/dsantosh1111/python/blob/master/lab1/5.png)
 
 
 **Output:**
 
-
+![](https://github.com/dsantosh1111/python/blob/master/lab1/6.png)
 
 **4) Given a string, find the longest sub-string without repeating characters along with the length.**
 
@@ -63,11 +71,11 @@ In this we have tuples with students names and their marks in each subject. We n
 
 **Code:**
 
-
+![](https://github.com/dsantosh1111/python/blob/master/lab1/7.png)
 
 **Output:**
 
-
+![](https://github.com/dsantosh1111/python/blob/master/lab1/8.png)
 
 **5) Write a python program to create any one of the following management systems.
      1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)
@@ -81,11 +89,13 @@ In this we have tuples with students names and their marks in each subject. We n
 
 **Code:**
 
+![](https://github.com/dsantosh1111/python/blob/master/lab1/9.png)
 
+![](https://github.com/dsantosh1111/python/blob/master/lab1/10.png)
 
 **Output:**
 
-
+![](https://github.com/dsantosh1111/python/blob/master/lab1/11.png)
 
 **6) Program a code which download a web-page contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file.**
 
@@ -93,6 +103,10 @@ In this we have tuples with students names and their marks in each subject. We n
 
 **Code:**
 
-
+![](https://github.com/dsantosh1111/python/blob/master/lab1/12.png)
 
 **Output:**
+
+![](https://github.com/dsantosh1111/python/blob/master/lab1/13.png)
+
+![](https://github.com/dsantosh1111/python/blob/master/lab1/14.png)
