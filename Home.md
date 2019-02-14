@@ -88,7 +88,8 @@ In this we have tuples with students names and their marks in each subject. We n
 
 
 **6) Program a code which download a web-page contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file.**
-**Work-Flow:**In this we need to parse the given website to get the required names or data from the website. In this case we have a wikipage and the output needs to be the list of states in a table in the page. so when we inspect the site we can see that all the names of states are in th tags so we find them all and save them to a file to get the required output. this can be done using find_all function imported from beautiful soap 4.The following are the respective code and outputs:
+
+**Work-Flow:** In this we need to parse the given website to get the required names or data from the website. In this case we have a wikipage and the output needs to be the list of states in a table in the page. so when we inspect the site we can see that all the names of states are in th tags so we find them all and save them to a file to get the required output. this can be done using find_all function imported from beautiful soap 4.The following are the respective code and outputs:
 
 **Code:**
 
