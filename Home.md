@@ -20,8 +20,8 @@ THE OBJECTIVE OF THIS LAB ASSIGNMENT IS TO PRACTICE TUPLES,LISTS, STRINGS, CLASS
 ### METHODS
 Following are the problems given in lab assignment, screenshots of code and output are shown below 
 
-**1) Write a program that computes the net amount of a bank account based a transaction log from console input.**
-**Work-Flow:**
+**1) Write a program that computes the net amount of a bank account based a transaction log from console input.** 
+**Work-Flow:** 
       In this we need to input the console with the required type of transaction and the amount and the program needs to output the balance after the transaction. In this program the user can input W for withdrawal and D for deposit and then the amount. In this we used the split operator to split the input into type of transaction and then the amount. The amount is then converted into int type and then the transaction is processed based on the type of transaction inputted.
 
 **Code:**
@@ -88,7 +88,7 @@ Following are the problems given in lab assignment, screenshots of code and outp
 
 **6) Program a code which download a web-page contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file.**
 **Work-Flow:**
-      In this we need to parse the given website to get the required names or data from the website. In this case we have a wikipage and the output needs to be the list of states in a table in the page. so when we inspect the site we can see that all the names of states are in <th> tags so we find them all and save them to a file to get the required output. this can be done using find_all function imported from beautiful soap 4.The following are the respective code and outputs:
+      In this we need to parse the given website to get the required names or data from the website. In this case we have a wikipage and the output needs to be the list of states in a table in the page. so when we inspect the site we can see that all the names of states are in th tags so we find them all and save them to a file to get the required output. this can be done using find_all function imported from beautiful soap 4.The following are the respective code and outputs:
 
 **Code:**
 
