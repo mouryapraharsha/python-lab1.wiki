@@ -35,8 +35,10 @@ Following are the problems given in lab assignment, screenshots of code and outp
 
 
 **2) Create a dictionary with keys as names and values as list of (subjects, marks) in sorted order.**
+
 **Work-Flow:**
-      In this we have tuples with students names and their marks in each subject. We need to create a dictionary which has the students name and marks of all subjects with his name. So, in this we use setdefault() function for the dictionary. This function returns the value of the key if it is available or creates a new key. So, alla marks with same key are assigned to the same student or creates a new key if a new key is inputted.
+
+      In this we have tuples with students names and their marks in each subject. We need to create a dictionary which has the students name and marks of all subjects with his name. So, in this we use setdefault() function for the dictionary. This function returns the value of the key if it is available or creates a new key. So, all marks with same key are assigned to the same student or creates a new key if a new key is inputted.
 
 **Code:**
 
@@ -47,7 +49,9 @@ Following are the problems given in lab assignment, screenshots of code and outp
 
 
 **3) Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".Find the list of students who are attending both the classes.Also find the list of students who are not common in both the classes. Print the both lists. Consider accepting the input from the console for list of students that belong to class “Python” and class “Web Application”.**
+
 **Work-Flow:**
+
       In this we use and operator "&" between the lists to to get the list of students who go to both the subjects and use union function on students who go only for python and only for web lists to the list of students who don't have both the subjects in common. And at last we run a while loop to get the required list of students going to python or web.
 
 **Code:**
@@ -59,7 +63,9 @@ Following are the problems given in lab assignment, screenshots of code and outp
 
 
 **4) Given a string, find the longest sub-string without repeating characters along with the length.**
+
 **Work-Flow:**
+
       In this we need to find the longest sub-string present in a given string without repeating characters along with its length. This can be done as shown below:
 
 **Code:**
@@ -77,7 +83,9 @@ Following are the problems given in lab assignment, screenshots of code and outp
          the classes c. Your code should show inheritance at least once d. Your code should have one super call e. Use of 
          self is required f. Use at least one private data member in your code g. Use multiple Inheritance at least once 
          h. Create instances of all classes and show the relationship between them**
+
 **Work-Flow:**
+
       All the requirements can be seen in the program code below:
 
 **Code:**
